@@ -60,6 +60,7 @@ const dataGolf = [
     { title: "핀크스CC 회원권", sub: "SK그룹 운영 27홀·포도호텔 할인 및 국내외 제휴 혜택", tag: "제주 서귀포시", link: "pinx-cc/" },
     { title: "캐슬렉스CC 회원권", sub: "서울 송파·강남과 인접한 전통의 하남 18홀", tag: "경기 하남", link: "castlex-cc/" },
     { title: "오크밸리CC 회원권", sub: "HDC리조트 운영 36홀·주중·정회원 및 골프·콘도 복합회원권", tag: "강원 원주", link: "oakvalley-cc/" },
+    { title: "안성CC 회원권", sub: "정회원 7~8만원대 그린피·배우자 우대 안성 18홀", tag: "경기 안성", link: "ansung-cc/" },
 ];
 
 const dataCondo = [
