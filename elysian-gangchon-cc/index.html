@@ -204,22 +204,27 @@
 <body class="antialiased flex flex-col min-h-screen text-[16px]">
 
     <!-- 상단 네비게이션 -->
-    <nav class="fixed w-full z-50 bg-[#143831] backdrop-blur-md shadow-sm transition-all duration-300 h-20 flex items-center border-b border-white/10">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full flex justify-between items-center">
-            <a href="/" class="flex items-center gap-3.5 flex-shrink-0">
-                <div class="w-11 h-11 rounded-full bg-brand-accent flex items-center justify-center text-brand-dark shadow-md flex-shrink-0">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+    <nav aria-label="메인 메뉴" class="fixed top-0 left-0 w-full z-50 bg-[#143831] backdrop-blur-md shadow-sm transition-all duration-300 h-20 flex items-center border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-2.5 sm:px-6 lg:px-8 w-full flex justify-between items-center">
+            <a href="/" class="flex items-center gap-1.5 sm:gap-3.5 cursor-pointer flex-shrink-0" aria-label="서치회원권 홈으로 이동">
+                <div class="w-8 h-8 sm:w-11 sm:h-11 rounded-full bg-brand-accent flex items-center justify-center text-brand-dark shadow-md flex-shrink-0 transition-all">
+                    <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
                     </svg>
                 </div>
                 <div class="flex flex-col justify-center leading-none">
-                    <span class="font-bold text-[19px] md:text-[22px] tracking-tight text-white">서치회원권</span>
-                    <span class="text-[12px] md:text-[13px] tracking-wider text-brand-accent font-semibold mt-1">SEARCH MEMBERSHIP</span>
+                    <span class="font-bold text-[16px] sm:text-[19px] md:text-[22px] tracking-tight text-white whitespace-nowrap transition-all">서치회원권</span>
+                    <span class="text-[12px] md:text-[13px] tracking-wider text-brand-accent font-semibold mt-1 hidden sm:block">SEARCH MEMBERSHIP</span>
                 </div>
             </a>
-            <a href="/#search-box" class="bg-white/10 hover:bg-white/20 border border-white/20 text-white px-3.5 py-2 rounded-lg text-xs md:text-sm font-medium transition-colors flex items-center gap-1.5 shadow-sm">
-                <i class="ph ph-magnifying-glass text-brand-accent"></i> 전체 매물·시세
-            </a>
+            <div class="flex items-center gap-1 sm:gap-2">
+                <a href="/#unnamed" class="flex bg-brand-accent/20 hover:bg-brand-accent/30 border border-brand-accent/40 text-brand-accent px-1.5 py-1.5 sm:px-3 sm:py-2 rounded-lg text-[10.5px] min-[400px]:text-[11px] sm:text-xs md:text-sm font-bold transition-colors items-center gap-0.5 sm:gap-1 shadow-sm whitespace-nowrap tracking-tight">
+                    <i class="ph-fill ph-crown text-brand-accent" aria-hidden="true"></i> 무기명 골프
+                </a>
+                <a href="/#search-box" class="flex bg-white/10 hover:bg-white/20 border border-white/20 text-white px-1.5 py-1.5 sm:px-3.5 sm:py-2 rounded-lg text-[10.5px] min-[400px]:text-[11px] sm:text-xs md:text-sm font-medium transition-colors items-center gap-0.5 sm:gap-1 shadow-sm whitespace-nowrap tracking-tight">
+                    <i class="ph ph-magnifying-glass text-brand-accent" aria-hidden="true"></i> 전체 매물·시세
+                </a>
+            </div>
         </div>
     </nav>
     <div class="h-20 w-full"></div>
@@ -247,7 +252,7 @@
         <section class="bg-brand-dark py-4 text-white shadow-inner border-b border-[#2c524a]">
             <div class="max-w-5xl mx-auto px-4 text-center">
                 <p class="text-[15px] md:text-base tracking-wide text-brand-accent font-semibold flex flex-col md:flex-row items-center justify-center gap-2">
-                    <i class="ph-fill ph-check-circle text-lg hidden md:inline"></i>
+                    <i class="ph-fill ph-check-circle text-lg hidden md:inline" aria-hidden="true"></i>
                     <span>개인·법인 구분되어 매매, 법인 반구좌 입회 가능합니다.</span>
                 </p>
             </div>
@@ -265,21 +270,21 @@
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-0">
                     <div class="overview-box">
                         <div class="overview-item">
-                            <div class="icon-circle"><i class="ph ph-buildings"></i></div>
+                            <div class="icon-circle"><i class="ph ph-buildings" aria-hidden="true"></i></div>
                             <div class="flex-grow">
                                 <h3 class="font-semibold text-lg text-gray-800 mb-0.5">운영사 및 모기업</h3>
                                 <p class="text-gray-600 text-[15.5px]">GS건설(주) / GS그룹</p>
                             </div>
                         </div>
                         <div class="overview-item">
-                            <div class="icon-circle"><i class="ph ph-flag"></i></div>
+                            <div class="icon-circle"><i class="ph ph-flag" aria-hidden="true"></i></div>
                             <div class="flex-grow">
                                 <h3 class="font-semibold text-lg text-gray-800 mb-0.5">규모 및 회원수</h3>
                                 <p class="text-gray-600 text-[15.5px]">회원제 27홀 / 약 647명</p>
                             </div>
                         </div>
                         <div class="overview-item">
-                            <div class="icon-circle"><i class="ph ph-calendar-plus"></i></div>
+                            <div class="icon-circle"><i class="ph ph-calendar-plus" aria-hidden="true"></i></div>
                             <div class="flex-grow">
                                 <h3 class="font-semibold text-lg text-gray-800 mb-0.5">개장일</h3>
                                 <p class="text-gray-600 text-[15.5px]">1997년 4월 1일</p>
@@ -288,7 +293,7 @@
                     </div>
                     <div class="overview-box">
                         <div class="overview-item">
-                            <div class="icon-circle"><i class="ph ph-money"></i></div>
+                            <div class="icon-circle"><i class="ph ph-money" aria-hidden="true"></i></div>
                             <div class="flex-grow">
                                 <h3 class="font-semibold text-lg text-gray-800 mb-0.5">일반 이용 요금</h3>
                                 <p class="text-gray-600 text-[15px] mt-1 leading-[1.7]">
@@ -299,7 +304,7 @@
                             </div>
                         </div>
                         <div class="overview-item">
-                            <div class="icon-circle"><i class="ph ph-star"></i></div>
+                            <div class="icon-circle"><i class="ph ph-star" aria-hidden="true"></i></div>
                             <div class="flex-grow">
                                 <h3 class="font-semibold text-lg text-gray-800 mb-0.5">주요 거래 특징</h3>
                                 <p class="text-gray-600 text-[15px] mt-1 leading-[1.7]">
@@ -331,7 +336,7 @@
                         <div class="bg-white rounded-2xl p-5 sm:p-6 shadow-[0_4px_20px_rgba(0,0,0,0.03)] border border-gray-50 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition-transform hover:-translate-y-1 duration-300">
                             <div class="flex items-center gap-4 flex-shrink-0">
                                 <div class="w-12 h-12 rounded-xl bg-[#f8f5f0] flex items-center justify-center text-brand-accent text-2xl">
-                                    <i class="ph ph-car"></i>
+                                    <i class="ph ph-car" aria-hidden="true"></i>
                                 </div>
                                 <span class="font-bold text-gray-800 text-[16px]">주요 도로 인접</span>
                             </div>
@@ -344,7 +349,7 @@
                         <div class="bg-white rounded-2xl p-5 sm:p-6 shadow-[0_4px_20px_rgba(0,0,0,0.03)] border border-gray-50 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition-transform hover:-translate-y-1 duration-300">
                             <div class="flex items-center gap-4 flex-shrink-0">
                                 <div class="w-12 h-12 rounded-xl bg-[#f8f5f0] flex items-center justify-center text-brand-accent text-2xl">
-                                    <i class="ph ph-map-pin"></i>
+                                    <i class="ph ph-map-pin" aria-hidden="true"></i>
                                 </div>
                                 <span class="font-bold text-gray-800 text-[16px]">수도권 접근성</span>
                             </div>
@@ -357,7 +362,7 @@
                         <div class="bg-white rounded-2xl p-5 sm:p-6 shadow-[0_4px_20px_rgba(0,0,0,0.03)] border border-gray-50 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition-transform hover:-translate-y-1 duration-300">
                             <div class="flex items-center gap-4 flex-shrink-0">
                                 <div class="w-12 h-12 rounded-xl bg-[#f8f5f0] flex items-center justify-center text-brand-accent text-2xl">
-                                    <i class="ph ph-buildings"></i>
+                                    <i class="ph ph-buildings" aria-hidden="true"></i>
                                 </div>
                                 <span class="font-bold text-gray-800 text-[16px]">주소</span>
                             </div>
@@ -589,37 +594,38 @@
                 </div>
 
                 <!-- 3. VIP 무기명 라인업 -->
-                <div id="unnamed" class="scroll-mt-24 pt-4"></div>
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-0">
-                    <div class="glass-card p-5 sm:p-6 md:p-8 hover:shadow-xl transition-shadow duration-300 relative border-t-4 border-gray-900">
-                        <div class="flex flex-col mb-3">
-                            <h3 class="text-2xl font-bold text-gray-800 mb-2">VIP 무기명 회원권</h3>
-                            <span class="text-[14px] font-semibold text-white bg-gray-900 px-3 py-1 rounded inline-block w-max">분양가 6억원형</span>
+                <div id="unnamed" class="scroll-mt-24 pt-4">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-0">
+                        <div class="glass-card p-5 sm:p-6 md:p-8 hover:shadow-xl transition-shadow duration-300 relative border-t-4 border-gray-900">
+                            <div class="flex flex-col mb-3">
+                                <h3 class="text-2xl font-bold text-gray-800 mb-2">VIP 무기명 회원권</h3>
+                                <span class="text-[14px] font-semibold text-white bg-gray-900 px-3 py-1 rounded inline-block w-max">분양가 6억원형</span>
+                            </div>
+                            <div class="border-b border-gray-200 my-3"></div>
+                            <h4 class="text-[16px] font-bold text-brand-dark mb-2.5">그린피 및 이용 혜택</h4>
+                            <ul class="text-[15px] text-gray-600 space-y-2.5 leading-[1.7]">
+                                <li>• <strong>구성:</strong> 무기명 4인</li>
+                                <li>• <strong>이용 횟수:</strong> 주중 10회 / 주말 5회</li>
+                                <li>• <strong>요금(1인):</strong> 주중/주말 21,120원</li>
+                                <li>• <strong>요금(2인):</strong> 주중 90,000원 / 주말 100,000원</li>
+                                <li>• <strong>요금(1인):</strong> 주중 150,000원 / 주말 190,000원</li>
+                            </ul>
                         </div>
-                        <div class="border-b border-gray-200 my-3"></div>
-                        <h4 class="text-[16px] font-bold text-brand-dark mb-2.5">그린피 및 이용 혜택</h4>
-                        <ul class="text-[15px] text-gray-600 space-y-2.5 leading-[1.7]">
-                            <li>• <strong>구성:</strong> 무기명 4인</li>
-                            <li>• <strong>이용 횟수:</strong> 주중 10회 / 주말 5회</li>
-                            <li>• <strong>요금(1인):</strong> 주중/주말 21,120원</li>
-                            <li>• <strong>요금(2인):</strong> 주중 90,000원 / 주말 100,000원</li>
-                            <li>• <strong>요금(1인):</strong> 주중 150,000원 / 주말 190,000원</li>
-                        </ul>
-                    </div>
 
-                    <div class="glass-card p-5 sm:p-6 md:p-8 hover:shadow-xl transition-shadow duration-300 relative border-t-4 border-gray-900">
-                        <div class="flex flex-col mb-3">
-                            <h3 class="text-2xl font-bold text-gray-800 mb-2">VIP 무기명 회원권</h3>
-                            <span class="text-[14px] font-semibold text-white bg-gray-900 px-3 py-1 rounded inline-block w-max">분양가 10억원형</span>
+                        <div class="glass-card p-5 sm:p-6 md:p-8 hover:shadow-xl transition-shadow duration-300 relative border-t-4 border-gray-900">
+                            <div class="flex flex-col mb-3">
+                                <h3 class="text-2xl font-bold text-gray-800 mb-2">VIP 무기명 회원권</h3>
+                                <span class="text-[14px] font-semibold text-white bg-gray-900 px-3 py-1 rounded inline-block w-max">분양가 10억원형</span>
+                            </div>
+                            <div class="border-b border-gray-200 my-3"></div>
+                            <h4 class="text-[16px] font-bold text-brand-dark mb-2.5">그린피 및 이용 혜택</h4>
+                            <ul class="text-[15px] text-gray-600 space-y-2.5 leading-[1.7]">
+                                <li>• <strong>구성:</strong> 정회원 2인 + 무기명 4인</li>
+                                <li>• <strong>이용 횟수:</strong> 주중 12회 / 주말 8회</li>
+                                <li>• <strong>정회원 요금:</strong> 주중/주말 21,120원</li>
+                                <li>• <strong>무기명 요금:</strong> 주중 90,000원 / 주말 100,000원</li>
+                            </ul>
                         </div>
-                        <div class="border-b border-gray-200 my-3"></div>
-                        <h4 class="text-[16px] font-bold text-brand-dark mb-2.5">그린피 및 이용 혜택</h4>
-                        <ul class="text-[15px] text-gray-600 space-y-2.5 leading-[1.7]">
-                            <li>• <strong>구성:</strong> 정회원 2인 + 무기명 4인</li>
-                            <li>• <strong>이용 횟수:</strong> 주중 12회 / 주말 8회</li>
-                            <li>• <strong>정회원 요금:</strong> 주중/주말 21,120원</li>
-                            <li>• <strong>무기명 요금:</strong> 주중 90,000원 / 주말 100,000원</li>
-                        </ul>
                     </div>
                 </div>
             </div>
@@ -694,7 +700,7 @@
                 <!-- 최근 시황 브리핑 박스 -->
                 <div class="bg-white rounded-2xl p-5 sm:p-6 md:p-8 border border-gray-100 shadow-sm border-l-4 border-l-brand-accent mt-8 mb-0">
                     <div class="flex items-center gap-2 mb-3">
-                        <i class="ph-fill ph-newspaper text-brand-accent text-xl"></i>
+                        <i class="ph-fill ph-newspaper text-brand-accent text-xl" aria-hidden="true"></i>
                         <h3 class="font-bold text-lg text-brand-dark">엘리시안강촌CC 2026년 12월 시황 브리핑</h3>
                     </div>
                     <p class="text-gray-700 text-[15px] md:text-base leading-relaxed text-left md:text-justify">
@@ -717,7 +723,7 @@
                 <div class="space-y-6 mb-0">
                     <!-- 예약 방법 -->
                     <div class="bg-white rounded-xl p-5 sm:p-6 md:p-8 border border-gray-100 shadow-sm">
-                        <h3 class="text-xl font-bold text-gray-800 mb-3 pb-2.5 border-b"><i class="ph ph-calendar-check text-brand-accent mr-2"></i>공식 회원 예약 규정</h3>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3 pb-2.5 border-b"><i class="ph ph-calendar-check text-brand-accent mr-2" aria-hidden="true"></i>공식 회원 예약 규정</h3>
 
                         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-[16px] text-gray-700 mt-4">
                             <div>
@@ -740,7 +746,7 @@
                     <!-- 준비서류 -->
                     <div class="bg-white rounded-xl p-5 sm:p-6 md:p-8 border border-gray-100 shadow-sm">
                         <h3 class="text-xl font-bold text-gray-800 mb-3 pb-2.5 border-b border-gray-200 flex items-center gap-2">
-                            <i class="ph ph-folder-user text-brand-accent text-2xl"></i>명의개서 준비 서류
+                            <i class="ph ph-folder-user text-brand-accent text-2xl" aria-hidden="true"></i>명의개서 준비 서류
                         </h3>
                         <p class="text-[14px] text-gray-500 mb-5">
                             클럽 신청서 양식은 당사에서 준비하며, 개인·법인 구분 거래(뉴트윈스 제외) 및 법인 반구좌 입회 조건에 맞춰 아래 서류를 지참해 주시면 됩니다.
@@ -749,7 +755,7 @@
                         <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 text-[16px] text-gray-600">
                             <div class="bg-gray-50 p-5 sm:p-6 rounded-2xl border border-gray-200/80 shadow-sm space-y-4">
                                 <h4 class="text-[17px] font-bold text-brand-dark pb-2.5 border-b border-gray-200 flex items-center gap-2">
-                                    <i class="ph ph-upload-simple text-brand-accent text-xl"></i> 매도인 (양도)
+                                    <i class="ph ph-upload-simple text-brand-accent text-xl" aria-hidden="true"></i> 매도인 (양도)
                                 </h4>
                                 <ul class="space-y-2 text-[15px] text-gray-600 leading-[1.7]">
                                     <li>• <strong>개인:</strong> 인감증명서, 회원증</li>
@@ -759,7 +765,7 @@
 
                             <div class="bg-gray-50 p-5 sm:p-6 rounded-2xl border border-gray-200/80 shadow-sm space-y-4">
                                 <h4 class="text-[17px] font-bold text-brand-dark pb-2.5 border-b border-gray-200 flex items-center gap-2">
-                                    <i class="ph ph-download-simple text-brand-accent text-xl"></i> 매수인 (양수)
+                                    <i class="ph ph-download-simple text-brand-accent text-xl" aria-hidden="true"></i> 매수인 (양수)
                                 </h4>
                                 <ul class="space-y-2 text-[15px] text-gray-600 leading-[1.7]">
                                     <li>• <strong>개인:</strong> 인감증명서, 주민등록등본, 신분증 사본 각 1부, 사진 각 1매</li>
@@ -774,7 +780,7 @@
                         <div class="bg-white rounded-xl p-5 sm:p-6 md:p-8 border border-gray-100 shadow-sm flex flex-col justify-between">
                             <div>
                                 <h3 class="text-xl font-bold text-gray-800 mb-3 pb-2.5 border-b border-gray-200 flex items-center gap-2">
-                                    <i class="ph ph-handshake text-brand-accent text-2xl"></i>입회 진행 요약
+                                    <i class="ph ph-handshake text-brand-accent text-2xl" aria-hidden="true"></i>입회 진행 요약
                                 </h3>
                                 <ol class="space-y-2 text-[15px] text-gray-700 mt-4 leading-[1.7]">
                                     <li><strong>1. 매물 확정 및 계약:</strong> 회원권 종류(주중·정회원·무기명) 선택 및 계약금 진행</li>
@@ -791,7 +797,7 @@
                         <div class="bg-white rounded-xl p-5 sm:p-6 md:p-8 border border-gray-100 shadow-sm flex flex-col justify-between">
                             <div>
                                 <h3 class="text-xl font-bold text-gray-800 mb-3 pb-2.5 border-b border-gray-200 flex items-center gap-2">
-                                    <i class="ph ph-calculator text-brand-accent text-2xl"></i>부대비용 체크
+                                    <i class="ph ph-calculator text-brand-accent text-2xl" aria-hidden="true"></i>부대비용 체크
                                 </h3>
                                 <ul class="space-y-2.5 text-[15px] text-gray-700 bg-gray-50 p-5 rounded-lg leading-[1.7] mt-4">
                                     <li>• <strong>명의개서료:</strong> 660,000원</li>
@@ -806,7 +812,7 @@
                     <!-- 자주 묻는 질문 (FAQ) -->
                     <div class="bg-white rounded-xl p-5 sm:p-6 md:p-8 border border-gray-100 shadow-sm mb-0">
                         <h3 class="text-xl font-bold text-gray-800 mb-4 pb-2.5 border-b border-gray-200 flex items-center gap-2">
-                            <i class="ph ph-question text-brand-accent text-2xl"></i>엘리시안강촌CC 회원권 자주 묻는 질문
+                            <i class="ph ph-question text-brand-accent text-2xl" aria-hidden="true"></i>엘리시안강촌CC 회원권 자주 묻는 질문
                         </h3>
                         <div class="space-y-5">
                             <div class="bg-gray-50 p-5 rounded-xl border border-gray-200/70">
@@ -847,13 +853,13 @@
                     <!-- 모바일 원클릭 전화 / 카톡 연결 CTA 박스 -->
                     <div class="mt-6 w-full max-w-md flex flex-col sm:flex-row gap-3 mx-auto">
                         <a href="tel:010-6263-9552" class="w-full bg-[#c5a880] hover:bg-[#a38760] text-white font-bold text-[15px] sm:text-[17px] py-4 rounded-xl shadow-lg transition-all duration-300 flex items-center justify-center gap-2 transform hover:-translate-y-1 shadow-[0_10px_20px_rgba(197,160,89,0.3)]">
-                            <svg class="w-5 h-5 text-white flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <svg class="w-5 h-5 text-white flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498,4.493a1 1 0 01-.502,1.21l-2.257,1.13a11.042,11.042 0 005.516,5.516l1.13-2.257a1.13-1.13 0 011.21-.502l4.493,1.498a1,1 0 01.684.949V19a2 2 0 01-2,2h-1C9.716,21 3,14.284 3,6V5z"></path>
                             </svg>
                             <span>전화 상담</span>
                         </a>
                         <a href="https://pf.kakao.com/_MXnxiX/chat" target="_blank" rel="noopener noreferrer" class="w-full bg-[#FEE500] text-[#191919] font-bold text-[15px] sm:text-[17px] py-4 rounded-xl shadow-lg hover:bg-[#F4DC00] transition-all duration-300 flex items-center justify-center gap-2 transform hover:-translate-y-1">
-                            <svg class="w-5 h-5 text-[#191919] flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                            <svg class="w-5 h-5 text-[#191919] flex-shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                                 <path d="M12 4C6.477 4 2 7.582 2 12c0 2.518 1.419 4.767 3.633 6.186-.234 1.114-1.026 3.424-1.064 3.551-.039.127.042.186.138.125.076-.048 2.92-1.895 4.095-2.735C9.805 19.67 10.875 19.8 12 19.8c5.523 0 10-3.582 10-8s-4.477-8-10-8z"/>
                             </svg>
                             <span>카톡 문의</span>
@@ -905,7 +911,7 @@
                     </p>
                     <div class="flex flex-col gap-y-1 pt-1">
                         <a href="tel:010-6263-9552" class="text-white text-base md:text-lg font-bold flex items-center gap-2 hover:text-goldColor transition w-fit">
-                            <svg class="w-4 h-4 text-goldColor flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+                            <svg class="w-4 h-4 text-goldColor flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24" aria-hidden="true">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498,4.493a1 1 0 01-.502,1.21l-2.257,1.13a11.042,11.042 0 005.516,5.516l1.13-2.257a1.13-1.13 0 011.21-.502l4.493,1.498a1,1 0 01.684.949V19a2 2 0 01-2,2h-1C9.716,21 3,14.284 3,6V5z"></path>
                             </svg>
                             <span>010-6263-9552</span>
