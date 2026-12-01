@@ -61,6 +61,7 @@ const dataGolf = [
     { title: "캐슬렉스CC 회원권", sub: "서울 송파·강남과 인접한 전통의 하남 18홀", tag: "경기 하남", link: "castlex-cc/" },
     { title: "오크밸리CC 회원권", sub: "HDC리조트 운영 36홀·주중·정회원 및 골프·콘도 복합회원권", tag: "강원 원주", link: "oakvalley-cc/" },
     { title: "안성CC 회원권", sub: "정회원 7~8만원대 그린피·배우자 우대 안성 18홀", tag: "경기 안성", link: "ansung-cc/" },
+    { title: "한양CC 회원권", sub: "1964년 개장 서울 서북권 전통의 36홀 신·구코스", tag: "경기 고양", link: "hanyang-cc/" },
 ];
 
 const dataCondo = [
