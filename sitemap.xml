@@ -12,7 +12,6 @@
   </url>
 
   <!-- 2. 골프 회원권 상세 페이지 -->
-  <url><loc>https://www.searchmembership.co.kr/jayu-cc/</loc></url>
   <url><loc>https://www.searchmembership.co.kr/suwon-cc/</loc></url>
   <url><loc>https://www.searchmembership.co.kr/Rivera-golf/</loc></url>
   <url><loc>https://www.searchmembership.co.kr/88cc/</loc></url>
@@ -76,6 +75,7 @@
   <url><loc>https://www.searchmembership.co.kr/h1-cc/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://www.searchmembership.co.kr/korea-cc/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://www.searchmembership.co.kr/hanyang-cc/</loc><lastmod>2026-12-1</lastmod></url>
+  <url><loc>https://www.searchmembership.co.kr/jayu-cc/</loc><lastmod>2026-12-1</lastmod></url>
 
   <!-- 3. 콘도/리조트 회원권 상세 페이지 -->
   <url><loc>https://www.searchmembership.co.kr/sono-executive/</loc></url>
