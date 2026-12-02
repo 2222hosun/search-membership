@@ -62,6 +62,7 @@ const dataGolf = [
     { title: "오크밸리CC 회원권", sub: "HDC리조트 운영 36홀·주중·정회원 및 골프·콘도 복합회원권", tag: "강원 원주", link: "oakvalley-cc/" },
     { title: "안성CC 회원권", sub: "정회원 7~8만원대 그린피·배우자 우대 안성 18홀", tag: "경기 안성", link: "ansung-cc/" },
     { title: "한양CC 회원권", sub: "1964년 개장 서울 서북권 전통의 36홀 신·구코스", tag: "경기 고양", link: "hanyang-cc/" },
+    { title: "엘리시안제주CC 회원권", sub: "GS그룹 운영 36홀·골프텔 및 정회원 2만원대·국내외 제휴", tag: "제주 제주시", link: "elysian-Jeju-cc/" },
 ];
 
 const dataCondo = [
