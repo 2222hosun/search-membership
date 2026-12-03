@@ -4,76 +4,140 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="format-detection" content="telephone=no">
+
+    <!-- 리소스 사전 연결 및 대표 이미지 프리로드 -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="preconnect" href="https://unpkg.com" crossorigin>
+    <link rel="preload" as="image" href="1.webp" type="image/webp" fetchpriority="high">
     
     <!-- 네이버/구글 검색 상위 노출용 SEO -->
     <title>골드CC 회원권 시세 및 혜택 안내 | 용인 기흥 36홀 명문 | 서치회원권</title>
-    <meta name="description" content="GA KOREA 기흥관광개발(주) 운영 36홀 명문 골드CC 회원권 실거래 매물가, 주중·일반·주주 회원권 혜택과 시세. 용인권 대표 명문 골프장 회원권 상담은 서치회원권에서 확인하세요.">
+    <meta name="description" content="골드CC 회원권 2026년 12월 시세(주중 5,300만원·정회원 개인 9,000만원/법인 1억 900만원·주주 3억 800만원). 용인 기흥 36홀 혜택과 거래 절차를 안내합니다.">
     <meta name="keywords" content="골드CC, 골드CC회원권, 골드CC시세, 골드컨트리클럽, GA KOREA, 기흥관광개발, 용인명문골프장, 회원권거래소, 서치회원권">
 
-    <!-- 캐니컬 태그 및 오픈메타(OG) URL 필수 적용 -->
+    <!-- 캐니컬 태그 -->
     <link rel="canonical" href="https://www.searchmembership.co.kr/gold-cc/">
 
-    <!-- 캐시 제어 및 보안 헤더 (Cache-Control & Security) -->
-    <meta http-equiv="Cache-Control" content="max-age=31536000, public">
-    <meta http-equiv="X-Content-Type-Options" content="nosniff">
-
-    <!-- 파비콘 및 애플 터치 아이콘 필수 포함 -->
+    <!-- 파비콘 및 애플 터치 아이콘 -->
     <link rel="icon" type="image/png" sizes="512x512" href="/favicon.png">
     <link rel="shortcut icon" href="/favicon.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon-new.png">
     
-    <!-- 카카오톡/문자 공유 시 Open Graph -->
-    <meta property="og:type" content="website" />
+    <!-- 카카오톡/문자 공유 시 Open Graph & Twitter -->
+    <meta property="og:type" content="article" />
     <meta property="og:site_name" content="서치회원권">
     <meta property="og:locale" content="ko_KR">
     <meta property="og:title" content="골드CC 회원권 시세 및 혜택 안내 | 서치회원권" />
-    <meta property="og:description" content="GA KOREA 기흥관광개발(주)이 운영하는 36홀 명문 골드CC. 주중·일반·주주 회원권 시세와 알찬 혜택을 확인해 보세요." />
+    <meta property="og:description" content="골드CC 회원권 2026년 12월 시세(주중 5,300만원·정회원 개인 9,000만원/법인 1억 900만원·주주 3억 800만원). 용인 기흥 36홀 혜택과 거래 절차를 안내합니다." />
     <meta property="og:image" content="https://www.searchmembership.co.kr/gold-cc/1.jpg" />
     <meta property="og:url" content="https://www.searchmembership.co.kr/gold-cc/" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    <meta property="article:published_time" content="2026-11-06" />
+    <meta property="article:modified_time" content="2026-12-03" />
 
-    <!-- 구조화된 데이터 (Schema.org / JSON-LD) -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="골드CC 회원권 시세 및 혜택 안내 | 서치회원권" />
+    <meta name="twitter:description" content="골드CC 회원권 2026년 12월 시세(주중 5,300만원·정회원 개인 9,000만원/법인 1억 900만원·주주 3억 800만원). 용인 기흥 36홀 혜택과 거래 절차를 안내합니다." />
+    <meta name="twitter:image" content="https://www.searchmembership.co.kr/gold-cc/1.jpg" />
+
+    <!-- 구조화된 데이터 (Schema.org / JSON-LD @graph 통합) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "RealEstateAgent",
-      "name": "서치회원권",
-      "legalName": "회원권서치(주)",
-      "telephone": "010-6263-9552",
-      "url": "https://www.searchmembership.co.kr",
-      "image": "https://www.searchmembership.co.kr/gold-cc/1.jpg",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "성남대로 926, 603호 (야탑동, 분당메트로)",
-        "addressLocality": "성남시 분당구",
-        "addressRegion": "경기도",
-        "addressCountry": "KR"
-      }
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [{
-        "@type": "ListItem",
-        "position": 1,
-        "name": "홈",
-        "item": "https://www.searchmembership.co.kr/"
-      },{
-        "@type": "ListItem",
-        "position": 2,
-        "name": "골드CC 회원권",
-        "item": "https://www.searchmembership.co.kr/gold-cc/"
-      }]
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.searchmembership.co.kr/#organization",
+          "name": "서치회원권",
+          "legalName": "회원권서치(주)",
+          "url": "https://www.searchmembership.co.kr/",
+          "logo": "https://www.searchmembership.co.kr/main.jpg",
+          "telephone": "+82-10-6263-9552",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "성남대로 926, 603호 (야탑동, 분당메트로)",
+            "addressLocality": "성남시 분당구",
+            "addressRegion": "경기도",
+            "addressCountry": "KR"
+          },
+          "sameAs": [
+            "https://blog.naver.com/2-hosun",
+            "https://pf.kakao.com/_MXnxiX"
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://www.searchmembership.co.kr/gold-cc/#webpage",
+          "url": "https://www.searchmembership.co.kr/gold-cc/",
+          "name": "골드CC 회원권 시세 및 혜택 안내 | 용인 기흥 36홀 명문 | 서치회원권",
+          "inLanguage": "ko-KR",
+          "datePublished": "2026-11-06",
+          "dateModified": "2026-12-03",
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://www.searchmembership.co.kr/gold-cc/1.jpg"
+          },
+          "publisher": {
+            "@id": "https://www.searchmembership.co.kr/#organization"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.searchmembership.co.kr/gold-cc/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "홈",
+              "item": "https://www.searchmembership.co.kr/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "골드CC 회원권",
+              "item": "https://www.searchmembership.co.kr/gold-cc/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://www.searchmembership.co.kr/gold-cc/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "골드CC 회원권 2026년 12월 현재 시세는 얼마인가요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "2026년 12월 3일 기준 주중 회원권은 분양가 3,500만원(기명 1인)이 5,300만원, 분양가 4,700만원(동반 1인 월 1회)이 8,600만원이며, 정회원권은 개인 9,000만원, 법인 1억 900만원, 주주회원권은 3억 800만원 선입니다. 가족 및 지정회원 등록비(1인당 880만원)는 별도입니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "골드CC는 개인과 법인 간 회원권 교차 매매가 가능한가요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "회원권 종류에 따라 다릅니다. 주중 회원권과 주주회원권은 개인과 법인 간 매매 및 법인 반구좌 입회가 가능하지만, 일반 정회원권은 개인과 법인 간 교차 매매와 반구좌 입회가 불가합니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "골드CC 주주회원권 거래 시 주의해야 할 절차가 있나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "주주회원권은 정식 계약 진행 전 골프장 내부 품의 결재를 거치는 사전 입회 승인 절차(약 1주일 소요)가 필수이며, 입회 시 당 클럽 회원 2인의 추천이 필요합니다."
+              }
+            }
+          ]
+        }
+      ]
     }
     </script>
 
-    <!-- Tailwind CSS, 아이콘, 애니메이션 스크립트 -->
+    <!-- 폰트, Tailwind CSS, 아이콘 -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard-dynamic-subset.min.css" />
     <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://unpkg.com/@phosphor-icons/web"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <script src="https://unpkg.com/@phosphor-icons/web" defer></script>
 
     <script>
         tailwind.config = {
@@ -95,13 +159,7 @@
         }
     </script>
     <style>
-        @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
         body { font-family: 'Pretendard', sans-serif; background-color: #fcfcfc; color: #1e293b; line-height: 1.75; word-break: keep-all; overflow-wrap: break-word; }
-        
-        .hero-bg { background-size: cover; background-position: center; background-attachment: fixed; position: relative; }
-        @media (max-width: 768px) {
-            .hero-bg { background-attachment: scroll; }
-        }
         
         .section-padding { padding: 3.5rem 1rem; } 
         @media (min-width: 768px) { 
@@ -156,11 +214,9 @@
 
     <!-- 상단 네비게이션 -->
     <nav class="fixed w-full z-50 bg-[#143831] backdrop-blur-md shadow-sm transition-all duration-300 h-20 flex items-center border-b border-white/10">
-        <!-- 좌우 여백을 모바일에서 살짝 줄여 공간 확보 -->
         <div class="max-w-7xl mx-auto px-2.5 sm:px-6 lg:px-8 w-full flex justify-between items-center">
-            
-            <!-- 1. 로고 영역: 펼쳤을 때는 기존 그대로, 접었을 때만 로고 크기 축소 -->
-            <div class="flex items-center gap-1.5 sm:gap-3.5 cursor-pointer flex-shrink-0" onclick="window.location.href='../index.html'">
+            <!-- 1. 로고 영역 -->
+            <a href="/" class="flex items-center gap-1.5 sm:gap-3.5 flex-shrink-0">
                 <div class="w-8 h-8 sm:w-11 sm:h-11 rounded-full bg-brand-accent flex items-center justify-center text-brand-dark shadow-md flex-shrink-0 transition-all">
                     <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
@@ -170,14 +226,14 @@
                     <span class="font-bold text-[16px] sm:text-[19px] md:text-[22px] tracking-tight text-white whitespace-nowrap transition-all">서치회원권</span>
                     <span class="text-[12px] md:text-[13px] tracking-wider text-brand-accent font-semibold mt-1 hidden sm:block">SEARCH MEMBERSHIP</span>
                 </div>
-            </div>
+            </a>
             
-            <!-- 2. 버튼 영역: hidden을 제거하여 접었을 때도 노출되도록 하고, 펼쳤을 때는 기존과 동일한 여백 유지 -->
+            <!-- 2. 버튼 영역 -->
             <div class="flex items-center gap-1 sm:gap-2">
-                <a href="../index.html#unnamed" class="flex bg-brand-accent/20 hover:bg-brand-accent/30 border border-brand-accent/40 text-brand-accent px-1.5 py-1.5 sm:px-3 sm:py-2 rounded-lg text-[10.5px] min-[400px]:text-[11px] sm:text-xs md:text-sm font-bold transition-colors items-center gap-0.5 sm:gap-1 shadow-sm whitespace-nowrap tracking-tight">
+                <a href="/#unnamed" class="flex bg-brand-accent/20 hover:bg-brand-accent/30 border border-brand-accent/40 text-brand-accent px-1.5 py-1.5 sm:px-3 sm:py-2 rounded-lg text-[10.5px] min-[400px]:text-[11px] sm:text-xs md:text-sm font-bold transition-colors items-center gap-0.5 sm:gap-1 shadow-sm whitespace-nowrap tracking-tight">
                     <i class="ph-fill ph-crown text-brand-accent"></i> 무기명 골프
                 </a>
-                <a href="../index.html#search-box" class="flex bg-white/10 hover:bg-white/20 border border-white/20 text-white px-1.5 py-1.5 sm:px-3.5 sm:py-2 rounded-lg text-[10.5px] min-[400px]:text-[11px] sm:text-xs md:text-sm font-medium transition-colors items-center gap-0.5 sm:gap-1 shadow-sm whitespace-nowrap tracking-tight">
+                <a href="/#search-box" class="flex bg-white/10 hover:bg-white/20 border border-white/20 text-white px-1.5 py-1.5 sm:px-3.5 sm:py-2 rounded-lg text-[10.5px] min-[400px]:text-[11px] sm:text-xs md:text-sm font-medium transition-colors items-center gap-0.5 sm:gap-1 shadow-sm whitespace-nowrap tracking-tight">
                     <i class="ph ph-magnifying-glass text-brand-accent"></i> 전체 매물·시세
                 </a>
             </div>
@@ -185,13 +241,14 @@
     </nav>
     <div class="h-20 w-full"></div>
 
-    <!-- 메인 배너 (1.webp 적용) -->
-    <header id="hero-bg" class="hero-bg h-[78vh] min-h-[560px] flex flex-col items-center justify-center relative overflow-hidden text-center px-4" style="background-image: linear-gradient(rgba(10, 28, 24, 0.45), rgba(10, 28, 24, 0.55)), url('1.webp');">
-        <div class="absolute inset-0 bg-black/25 z-0"></div>
+    <!-- 메인 배너 (1.webp img 태그 적용) -->
+    <header id="hero-bg" class="h-[78vh] min-h-[560px] flex flex-col items-center justify-center relative overflow-hidden text-center px-4">
+        <img src="1.webp" alt="골드CC 대표 전경" width="1200" height="800" fetchpriority="high" decoding="async" class="absolute inset-0 w-full h-full object-cover object-center z-0">
+        <div class="absolute inset-0 z-0" style="background: linear-gradient(rgba(10, 28, 24, 0.55), rgba(10, 28, 24, 0.65));"></div>
         
-        <div class="relative z-10 max-w-4xl mx-auto w-full px-2 flex flex-col items-center justify-center animate__animated animate__fadeInUp mt-0">
+        <div class="relative z-10 max-w-4xl mx-auto w-full px-2 flex flex-col items-center justify-center mt-0">
             <span class="inline-block py-1.5 px-4 rounded-full bg-white/15 border border-white/30 backdrop-blur-md text-brand-accent text-xs md:text-sm font-semibold tracking-[0.18em] uppercase mb-5 shadow-sm">
-                PREMIUM GOLF & HERITAGE
+                PREMIUM GOLF &amp; HERITAGE
             </span>
             <h1 id="hero-title" class="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-5 drop-shadow-md">골드CC 회원권</h1>
             <p id="hero-desc" class="text-[16px] md:text-lg text-stone-100 font-normal max-w-2xl mx-auto drop-shadow-md leading-relaxed">
@@ -321,7 +378,7 @@
                     
                     <!-- 우측 지도 영역 -->
                     <div class="w-full lg:w-[55%] rounded-2xl overflow-hidden shadow-md border border-slate-200 h-[380px] lg:h-[420px] relative">
-                        <iframe src="https://www.google.com/maps/embed?pb=!1m5!3m3!1m2!1s0x357b4f92023045db%3A0x71428b2bb508dfcd!2z6rOo65OcQ0M!5e0!3m2!1sko!2skr!4v1791184731039!5m2!1sko!2skr" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m5!3m3!1m2!1s0x357b4f92023045db%3A0x71428b2bb508dfcd!2z6rOo65OcQ0M!5e0!3m2!1sko!2skr!4v1791184731039!5m2!1sko!2skr" title="골드CC 위치 안내 지도" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
                     </div>
                 </div>
             </div>
@@ -331,7 +388,7 @@
         <section id="facilities" class="section-padding bg-white border-t border-gray-200/60">
             <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center mb-12">
-                    <span class="block text-3xl md:text-4xl font-bold text-brand-dark mb-3 uppercase tracking-tight">Club Facilities & Course</span>
+                    <span class="block text-3xl md:text-4xl font-bold text-brand-dark mb-3 uppercase tracking-tight">Club Facilities &amp; Course</span>
                     <div class="w-16 h-1 bg-brand-accent mx-auto rounded-full mb-5"></div>
                     <h2 class="text-slate-600 max-w-2xl mx-auto text-[17px] md:text-lg font-semibold">격조 높은 부대시설과 사계절 다채로운 36홀 명문 코스 전경</h2>
                 </div>
@@ -339,7 +396,7 @@
                 <div class="space-y-12">
                     <!-- 클럽하우스 및 부대시설 (2~7.webp) -->
                     <div>
-                        <h3 class="text-xl font-bold text-slate-900 mb-6 border-l-4 border-brand-accent pl-3">클럽하우스 & 부대시설</h3>
+                        <h3 class="text-xl font-bold text-slate-900 mb-6 border-l-4 border-brand-accent pl-3">클럽하우스 &amp; 부대시설</h3>
                         <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
                             <div class="bg-brand-light/60 rounded-2xl p-3 border border-slate-200/80 shadow-sm">
                                 <div class="rounded-xl overflow-hidden shadow-sm mb-3">
@@ -382,7 +439,7 @@
 
                     <!-- 코스 전경 (8~9.webp) -->
                     <div>
-                        <h3 class="text-xl font-bold text-slate-900 mb-6 border-l-4 border-brand-accent pl-3">코스 전경 (챔피언 & 마스터)</h3>
+                        <h3 class="text-xl font-bold text-slate-900 mb-6 border-l-4 border-brand-accent pl-3">코스 전경 (챔피언 &amp; 마스터)</h3>
                         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                             <div class="bg-brand-light/60 rounded-2xl p-5 border border-slate-200/80 shadow-sm flex flex-col md:flex-row gap-4 items-center">
                                 <div class="rounded-xl overflow-hidden shadow-sm w-full md:w-1/2 flex-shrink-0">
@@ -530,12 +587,13 @@
             <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center mb-12">
                     <span class="text-sm font-bold tracking-widest text-brand-accentDark uppercase mb-2 block">Market Trends</span>
-                    <h2 class="text-3xl md:text-4xl font-bold text-brand-dark mb-4">실거래 시세 동향</h2>
+                    <h2 class="text-3xl md:text-4xl font-bold text-brand-dark mb-4">골드CC 2026년 12월 실거래 시세 동향</h2>
                     <div class="w-16 h-1 bg-brand-accent mx-auto rounded-full mb-5"></div>
                 </div>
 
                 <div class="overflow-x-auto bg-white rounded-2xl shadow-md border border-slate-200 mb-2">
                     <table class="w-full text-[15.5px] md:text-[16px] text-left">
+                        <caption class="sr-only">골드CC 2026년 12월 회원권 시세표</caption>
                         <thead class="uppercase">
                             <tr>
                                 <th scope="col" class="px-5 sm:px-6 py-4 font-semibold">회원권 종류 및 구성</th>
@@ -545,7 +603,7 @@
                         <tbody class="divide-y divide-slate-200">
                             <tr class="hover:bg-slate-50/80 transition-colors">
                                 <td class="px-5 sm:px-6 py-4 font-semibold text-brand-dark bg-white">주중 회원권 (분양가 3,500만 / 기명 1인)</td>
-                                <td class="px-5 sm:px-6 py-4 text-right text-brand-accentDark font-extrabold text-lg sm:text-xl bg-white whitespace-nowrap">5,500만원</td>
+                                <td class="px-5 sm:px-6 py-4 text-right text-brand-accentDark font-extrabold text-lg sm:text-xl bg-white whitespace-nowrap">5,300만원</td>
                             </tr>
                             <tr class="hover:bg-slate-50/80 transition-colors">
                                 <td class="px-5 sm:px-6 py-4 font-semibold text-brand-dark bg-slate-50/50">주중 회원권 (분양가 4,700만 / 동반 1인 월 1회)</td>
@@ -561,11 +619,11 @@
                             </tr>
                             <tr class="hover:bg-slate-50/80 transition-colors">
                                 <td class="px-5 sm:px-6 py-4 font-semibold text-brand-dark bg-white">정회원권 (법인)</td>
-                                <td class="px-5 sm:px-6 py-4 text-right text-brand-accentDark font-extrabold text-lg sm:text-xl bg-white whitespace-nowrap">1억 500만원</td>
+                                <td class="px-5 sm:px-6 py-4 text-right text-brand-accentDark font-extrabold text-lg sm:text-xl bg-white whitespace-nowrap">1억 900만원</td>
                             </tr>
                             <tr class="hover:bg-slate-50/80 transition-colors">
                                 <td class="px-5 sm:px-6 py-4 font-semibold text-brand-dark bg-slate-50/50">주주회원권 (개인/법인 무관)</td>
-                                <td class="px-5 sm:px-6 py-4 text-right text-brand-accentDark font-extrabold text-lg sm:text-xl bg-slate-50/50 whitespace-nowrap">3억 1,100만원</td>
+                                <td class="px-5 sm:px-6 py-4 text-right text-brand-accentDark font-extrabold text-lg sm:text-xl bg-slate-50/50 whitespace-nowrap">3억 800만원</td>
                             </tr>
                             <tr>
                                 <td colspan="2" class="px-5 sm:px-6 py-4 text-[14px] text-slate-600 bg-slate-50 text-center font-normal leading-[1.7]">
@@ -576,26 +634,26 @@
                         </tbody>
                     </table>
                 </div>
-                <p class="text-[13.5px] text-slate-600 font-semibold text-center md:text-right mt-2">최종 시세 기준일: 2026년 11월 6일</p>
+                <p class="text-[13.5px] text-slate-600 font-semibold text-center md:text-right mt-2">최종 시세 기준일: 2026년 12월 3일</p>
 
                 <!-- 최근 시황 브리핑 -->
                 <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm border-l-4 border-l-brand-accent mt-8 mb-0">
                     <div class="flex items-center gap-2 mb-3">
                         <i class="ph-fill ph-newspaper text-brand-accentDark text-xl"></i>
-                        <h3 class="font-bold text-lg text-brand-dark">최근 시황 브리핑</h3>
+                        <h3 class="font-bold text-lg text-brand-dark">골드CC 2026년 12월 시황 브리핑</h3>
                     </div>
                     <p class="text-slate-700 text-[15.5px] md:text-[16px] leading-[1.8] text-left md:text-justify">
-                        용인 기흥에 자리 잡아 수도권 남부에서 접근성이 무척 뛰어난 골드CC는 36홀의 안정적인 규모를 바탕으로 실수요자분들이 사계절 꾸준히 찾으시는 곳이거든요. 현재 일반 정회원권은 개인 매물이 9,000만원, 법인 매물이 1억 100만원 선에 호가를 형성하고 있는데, 이곳은 개인과 법인 간의 교차 매매가 엄격히 제한되어 있어 입회 시 반드시 명의에 맞는 물건으로 매칭하셔야 하죠. 반면 정회원과 배우자에게 파격적인 그린피 우대를 제공하는 주주회원권은 현재 3억 1,100만원 선에서 거래되며, 개인 법인 간 자유로운 매매가 가능한 대신 계약 진행 전 클럽의 사전 입회 승인 절차를 반드시 거쳐야 한다는 점을 미리 체크해 두시면 좋습니다. 전반적인 시장이 다소 조용한 흐름을 보이고 있지만 워낙 입지가 훌륭하고 실속 있는 혜택을 갖춘 구장이라, 실수요 목적의 매수와 매도 호가가 차분하게 간극을 좁혀가는 보합세 분위기가 이어지고 있습니다.
+                        용인 기흥IC 인근에 위치한 골드CC는 36홀 규모와 수도권 남부 접근성을 바탕으로 실수요 거래가 꾸준히 이어지는 구장입니다. 2026년 12월 현재 주중 회원권(분양가 3,500만원)은 5,300만원 선으로 소폭 조정되었고, 일반 정회원권은 개인 9,000만원, 법인 1억 900만원 수준에서 호가가 형성되어 있습니다. 일반 정회원권은 개인과 법인 간 교차 매매가 제한되어 있어 매수 시 명의 구분을 반드시 확인해야 합니다. 주주와 배우자 그린피 우대 폭이 큰 주주회원권은 3억 800만원 선에서 거래되며, 개인·법인 구분 없이 매매할 수 있는 대신 계약 전 골프장 사전 입회 승인 절차를 거쳐야 합니다.
                     </p>
                 </div>
             </div>
         </section>
 
-        <!-- ⑥ 예약, 절차, 서류 -->
+        <!-- ⑥ 예약, 절차, 서류, FAQ -->
         <section id="extra-guides" class="section-padding bg-brand-light border-t border-gray-200/60">
             <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
                 <div class="text-center mb-12">
-                    <span class="text-sm font-bold tracking-widest text-brand-accentDark uppercase mb-2 block">Guide & Procedures</span>
+                    <span class="text-sm font-bold tracking-widest text-brand-accentDark uppercase mb-2 block">Guide &amp; Procedures</span>
                     <h2 class="text-3xl md:text-4xl font-bold text-brand-dark mb-4">골드CC 예약 규정 및 거래 절차</h2>
                     <div class="w-16 h-1 bg-brand-accent mx-auto rounded-full mb-5"></div>
                     <p class="text-slate-600 max-w-2xl mx-auto text-[16px] font-medium leading-relaxed">안전한 회원권 거래 절차, 예약 규정 및 명의개서 준비서류를 확인해 드립니다.</p>
@@ -634,10 +692,10 @@
                                     <i class="ph ph-handshake text-brand-dark text-2xl"></i>안전 거래 절차 <span class="text-xs bg-red-100 text-red-600 px-2 py-0.5 rounded font-bold">주주회원권 사전 승인 필수</span>
                                 </h3>
                                 <ol class="space-y-2.5 text-[15px] text-slate-700 mt-4 leading-[1.75] list-decimal pl-5 marker:text-brand-dark marker:font-bold">
-                                    <li><strong>매수 상담:</strong> 최적의 실시간 매물 확보</li>
+                                    <li><strong>매수 상담:</strong> 실시간 매물 확인 및 조건 조율</li>
                                     <li><strong>사전 승인 신청:</strong> 골프장 내부 품의 결재 (약 1주일 소요)</li>
-                                    <li><strong>승인 통보:</strong> 사전 입회 승인 득결 후 거래소 통보</li>
-                                    <li><strong>서류 접수:</strong> 정식 계약 서류 골프장 접수 및 담당자 결재</li>
+                                    <li><strong>승인 통보:</strong> 사전 입회 승인 완료 후 거래소 통보</li>
+                                    <li><strong>서류 접수:</strong> 계약 서류 골프장 접수 및 담당자 결재</li>
                                     <li><strong>개서 완료:</strong> 명의개서료 입금 및 개서 완료 문자 안내</li>
                                     <li><strong>마무리:</strong> 취득세 고지서 발송 및 익월 회원증서 우편 발송</li>
                                 </ol>
@@ -660,10 +718,10 @@
                         </div>
                     </div>
 
-                    <!-- 준비서류 (개인/법인 고객 직접 준비 항목) -->
+                    <!-- 준비서류 -->
                     <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm">
                         <h3 class="text-xl font-bold text-slate-900 mb-3 pb-3 border-b border-slate-200 flex items-center gap-2"><i class="ph ph-folder-user text-brand-dark text-2xl"></i>명의개서 준비 서류</h3>
-                        <p class="text-[14px] text-brand-accentDark font-semibold mb-6">※ 골프장 자체 신청서 양식 등은 거래소에서 모두 준비해 드리며, 아래는 고객님께서 직접 준비해주셔야 하는 필수 서류입니다.</p>
+                        <p class="text-[14px] text-brand-accentDark font-semibold mb-6">※ 골프장 신청서 양식은 거래소에서 준비해 드리며, 입회 시 당 클럽 회원 2인 추천이 필요합니다.</p>
                         
                         <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-[15px] text-slate-700">
                             <!-- 매도인 -->
@@ -679,7 +737,7 @@
                                     </div>
                                     <div class="border-t border-dashed border-slate-200 pt-3">
                                         <span class="font-bold text-slate-900 text-[15px] block mb-1">법인 양도</span>
-                                        <p class="text-slate-700 text-[14.5px]">• 법인인감증명서 1통<br>• 사업자등록증 사본 1통<br>• 회원증 및 회원카드 (주주회원은 주식증서 포함 반납)</p>
+                                        <p class="text-slate-700 text-[14.5px]">• 법인인감증명서 1통, 사업자등록증 사본 1통<br>• 회원증 및 회원카드 (주주회원은 주식증서 포함 반납)</p>
                                     </div>
                                 </div>
                             </div>
@@ -693,13 +751,35 @@
                                 <div class="p-5 space-y-4">
                                     <div>
                                         <span class="font-bold text-slate-900 text-[15px] block mb-1">개인 양수</span>
-                                        <p class="text-slate-700 text-[14.5px]">• 인감증명서 1통<br>• 주민등록등본 1통<br>• 이력서(경력서), 사진 2매</p>
+                                        <p class="text-slate-700 text-[14.5px]">• 인감증명서 1통, 주민등록등본 1통<br>• 이력서(경력서), 사진 2매</p>
                                     </div>
                                     <div class="border-t border-dashed border-slate-200 pt-3">
                                         <span class="font-bold text-slate-900 text-[15px] block mb-1">법인 양수</span>
-                                        <p class="text-slate-700 text-[14.5px]">• 법인인감증명서 1통, 법인등기부등본 1통<br>• 사업자등록증 사본 1통<br>• 지명인 등재 서류: 재직증명서, 경력서, 사진 2매</p>
+                                        <p class="text-slate-700 text-[14.5px]">• 법인인감증명서 1통, 법인등기부등본 1통, 사업자등록증 사본 1통<br>• 지명인 등재 서류: 재직증명서, 경력서, 사진 2매</p>
                                     </div>
                                 </div>
+                            </div>
+                        </div>
+                        <p class="text-[14px] text-slate-600 mt-5 text-right">
+                            서치회원권 거래 절차 및 안내 사항은 <a href="/about" class="text-brand-dark font-semibold underline hover:text-brand-accentDark">서치회원권 소개 페이지</a>에서도 확인하실 수 있습니다.
+                        </p>
+                    </div>
+
+                    <!-- 자주 묻는 질문 (FAQ) -->
+                    <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+                        <h3 class="text-xl font-bold text-slate-900 mb-5 pb-3 border-b border-slate-200 flex items-center gap-2"><i class="ph ph-question text-brand-dark text-2xl"></i>골드CC 회원권 자주 묻는 질문</h3>
+                        <div class="space-y-5">
+                            <div class="pb-5 border-b border-slate-100">
+                                <h4 class="font-bold text-[16px] text-brand-dark mb-1.5">Q. 골드CC 회원권 2026년 12월 현재 시세는 얼마인가요?</h4>
+                                <p class="text-[15px] text-slate-700 leading-[1.75]">2026년 12월 3일 기준 주중 회원권은 분양가 3,500만원(기명 1인)이 5,300만원, 분양가 4,700만원(동반 1인 월 1회)이 8,600만원이며, 정회원권은 개인 9,000만원, 법인 1억 900만원, 주주회원권은 3억 800만원 선입니다. 가족 및 지정회원 등록비(1인당 880만원)는 별도입니다.</p>
+                            </div>
+                            <div class="pb-5 border-b border-slate-100">
+                                <h4 class="font-bold text-[16px] text-brand-dark mb-1.5">Q. 골드CC는 개인과 법인 간 회원권 교차 매매가 가능한가요?</h4>
+                                <p class="text-[15px] text-slate-700 leading-[1.75]">회원권 종류에 따라 다릅니다. 주중 회원권과 주주회원권은 개인과 법인 간 매매 및 법인 반구좌 입회가 가능하지만, 일반 정회원권은 개인과 법인 간 교차 매매와 반구좌 입회가 불가합니다.</p>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-[16px] text-brand-dark mb-1.5">Q. 골드CC 주주회원권 거래 시 주의해야 할 절차가 있나요?</h4>
+                                <p class="text-[15px] text-slate-700 leading-[1.75]">주주회원권은 정식 계약 진행 전 골프장 내부 품의 결재를 거치는 사전 입회 승인 절차(약 1주일 소요)가 필수이며, 입회 시 당 클럽 회원 2인의 추천이 필요합니다.</p>
                             </div>
                         </div>
                     </div>
@@ -709,17 +789,17 @@
     </main>
 
     <!-- 하단 상담 연결 박스 -->
-    <section id="consult" class="py-12 bg-white relative">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 fade-up mb-0">
+    <section id="consult" class="py-12 bg-white relative scroll-mt-24">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 mb-0">
             <div class="bg-gradient-to-br from-[#143831] to-gray-900 rounded-3xl p-8 md:p-12 text-center shadow-2xl relative overflow-hidden border border-brand-accent/30">
                 <div class="absolute top-0 right-0 -mr-16 -mt-16 w-64 h-64 rounded-full bg-brand-accent opacity-10 blur-3xl"></div>
                 <div class="absolute bottom-0 left-0 -ml-16 -mb-16 w-48 h-48 rounded-full bg-white opacity-5 blur-2xl"></div>
 
                 <div class="relative z-10">
                     <p class="text-brand-accent font-medium tracking-widest text-sm md:text-[15px] mb-3">수려한 숲과 어우러진 프라이빗한 여유</p>
-                    <h2 class="text-3xl md:text-4xl font-bold text-white mb-6 leading-tight">
+                    <p class="text-3xl md:text-4xl font-bold text-white mb-6 leading-tight">
                         초록빛 물결 위에 피어나는 여유로움과<br class="hidden sm:inline"> 변치 않는 품격의 라운드를 경험하십시오
-                    </h2>
+                    </p>
                     <p class="text-gray-300 mb-10 max-w-2xl mx-auto text-base md:text-lg leading-relaxed font-normal">
                         시간이 지나도 변치 않는 골드CC의 가치<br>실시간 정확한 시세 확인부터 안전한 책임 거래까지 약속드립니다
                     </p>
@@ -731,7 +811,7 @@
                             </svg>
                             <span>전화 상담</span>
                         </a>
-                        <a href="http://pf.kakao.com/_MXnxiX/chat" target="_blank" rel="noopener noreferrer" class="w-full bg-[#FEE500] text-[#191919] font-bold text-[15px] sm:text-[17px] py-4 rounded-xl shadow-lg hover:bg-[#F4DC00] transition-all duration-300 flex items-center justify-center gap-2 transform hover:-translate-y-1">
+                        <a href="https://pf.kakao.com/_MXnxiX/chat" target="_blank" rel="noopener noreferrer" class="w-full bg-[#FEE500] text-[#191919] font-bold text-[15px] sm:text-[17px] py-4 rounded-xl shadow-lg hover:bg-[#F4DC00] transition-all duration-300 flex items-center justify-center gap-2 transform hover:-translate-y-1">
                             <svg class="w-5 h-5 text-[#191919] flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
                                 <path d="M12 4C6.477 4 2 7.582 2 12c0 2.518 1.419 4.767 3.633 6.186-.234 1.114-1.026 3.424-1.064 3.551-.039.127.042.186.138.125.076-.048 2.92-1.895 4.095-2.735C9.805 19.67 10.875 19.8 12 19.8c5.523 0 10-3.582 10-8s-4.477-8-10-8z"/>
                             </svg>
@@ -767,15 +847,15 @@
                 <div class="flex flex-col gap-y-2">
                     <p class="text-white font-bold text-base tracking-wide uppercase mb-1">Menu</p>
                     <ul class="flex flex-col gap-y-2 text-stone-300 text-sm font-medium">
-                        <li><a href="../about.html" class="hover:text-white transition">서치회원권 소개</a></li>
-                        <li><a href="../index.html#search-box" class="hover:text-white transition">회원권 혜택과 시세 안내</a></li>
-                        <li><a href="../index.html#exclusive-offering" class="hover:text-white transition">분양 안내</a></li>
-                        <li><a href="../index.html#unnamed" class="hover:text-white transition">무기명 골프</a></li>
+                        <li><a href="/about.html" class="hover:text-white transition">서치회원권 소개</a></li>
+                        <li><a href="/#search-box" class="hover:text-white transition">회원권 혜택과 시세 안내</a></li>
+                        <li><a href="/#exclusive-offering" class="hover:text-white transition">분양 안내</a></li>
+                        <li><a href="/#unnamed" class="hover:text-white transition">무기명 골프</a></li>
                         <li><a href="#consult" class="hover:text-white transition">1:1 맞춤 상담 신청</a></li>
                     </ul>
                 </div>
 
-                <!-- 3단: 콘택트 센터 (법인명 추가) -->
+                <!-- 3단: 콘택트 센터 -->
                 <div class="flex flex-col gap-y-2">
                     <p class="text-white font-bold text-base tracking-wide uppercase mb-1">Contact Center</p>
                     <p class="text-stone-300 text-sm leading-relaxed font-normal">
