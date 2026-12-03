@@ -64,6 +64,7 @@ const dataGolf = [
     { title: "한양CC 회원권", sub: "1964년 개장 서울 서북권 전통의 36홀 신·구코스", tag: "경기 고양", link: "hanyang-cc/" },
     { title: "엘리시안제주CC 회원권", sub: "GS그룹 운영 36홀·골프텔 및 정회원 2만원대·국내외 제휴", tag: "제주 제주시", link: "elysian-Jeju-cc/" },
     { title: "프리스틴밸리CC 회원권", sub: "정회원 약 300명 소수 회원제·2만원대 그린피 가평 18홀", tag: "경기 가평", link: "pristinevalley-cc/" },
+    { title: "세종에머슨CC 회원권", sub: "아난티그룹 27홀·주중·정회원 및 다양한 무기명 구좌", tag: "세종 전의", link: "sejongemerson-cc/" },
 ];
 
 const dataCondo = [
@@ -121,6 +122,7 @@ const dataUnnamed = [
     { title: "블랙스톤제주CC 무기명", sub: "정회원 2인 + 무기명 4인", tag: "제주 제주시", link: "blackstone-jeju-cc/#unnamed" },
     { title: "오크밸리CC 동반", sub: "정회원 1인 + 지정 3인 + 동반 2인", tag: "강원 원주", link: "oakvalley-cc/#unnamed" },
     { title: "프리스틴밸리CC 무기명", sub: "정회원 1인 + 지정 2인 + 무기명 1인 · 주말 6회", tag: "경기 가평", link: "pristinevalley-cc/#unnamed" },
+    { title: "세종에머슨CC 무기명", sub: "주중 무기명 및 정회원 1인 + 무기명 4인", tag: "세종 전의", link: "sejongemerson-cc/#unnamed" },
 ];
 
 // [분양 안내 섹션 데이터] - 여기에 원하는 분양 상품들을 추가하시면 카드가 자동으로 생성됩니다!
