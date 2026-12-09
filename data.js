@@ -66,6 +66,7 @@ const dataGolf = [
     { title: "프리스틴밸리CC 회원권", sub: "정회원 약 300명 소수 회원제·2만원대 그린피 가평 18홀", tag: "경기 가평", link: "pristinevalley-cc/" },
     { title: "세종에머슨CC 회원권", sub: "아난티그룹 27홀·주중·정회원 및 다양한 무기명 구좌", tag: "세종 전의", link: "sejongemerson-cc/" },
     { title: "제주해비치CC", sub: "현대자동차그룹 36홀 · 골프·호텔·리조트 연계 · 2인 플레이", tag: "제주 서귀포", link: "haevichi-jeju-cc/" },
+    { title: "비에이비스타CC", sub: "54홀 규모 · 무기명 4인 및 주중무기명 라인업", tag: "경기 이천", link: "bavista-cc/" },
 ];
 
 const dataCondo = [
@@ -126,6 +127,7 @@ const dataUnnamed = [
     { title: "프리스틴밸리CC 무기명", sub: "정회원 1인 + 지정 2인 + 무기명 1인 · 주말 6회", tag: "경기 가평", link: "pristinevalley-cc/#unnamed" },
     { title: "세종에머슨CC 무기명", sub: "주중 무기명 및 정회원 1인 + 무기명 4인", tag: "세종 전의", link: "sejongemerson-cc/#unnamed" },
     { title: "제주해비치CC 무기명", sub: "정회원 1인 + 준회원 1인 + 무기명 1인", tag: "제주 서귀포", link: "haevichi-jeju-cc/#unnamed" },
+    { title: "비에이비스타CC 무기명", sub: "주중무기명 · 무기명 4인 (주중 10만 · 주말 13만)", link: "bavista-cc/#unnamed" },
 ];
 
 // [분양 안내 섹션 데이터] - 여기에 원하는 분양 상품들을 추가하시면 카드가 자동으로 생성됩니다!
