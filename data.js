@@ -69,6 +69,7 @@ const dataGolf = [
     { title: "비에이비스타CC", sub: "54홀 규모 · 무기명 4인 및 주중무기명 라인업", tag: "경기 이천", link: "bavista-cc/" },
     { title: "정산CC", sub: "27홀 · 약 350명 소수정예 · 정회원 21,120원 · 개인·법인 교차", tag: "경남 김해", link: "jeongsan-cc/" },
     { title: "가평베네스트CC", sub: "회원제 27홀 · 약 500명 소수 회원 · 안양CC 주중 대우", tag: "경기 가평", link: "gapyeong-benest-cc/" },
+    { title: "창원CC", sub: "주주회원제 18홀 · 그린피 3만원 · 동반인 할인", tag: "경남 창원", link: "changwon-cc/" },
 ];
 
 const dataCondo = [
