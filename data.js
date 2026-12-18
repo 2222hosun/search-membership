@@ -72,6 +72,7 @@ const dataGolf = [
     { title: "창원CC", sub: "주주회원제 18홀 · 그린피 3만원 · 동반인 할인", tag: "경남 창원", link: "changwon-cc/" },
     { title: "도고CC", sub: "충남 아산 18홀 회원제 · 1975년 개장 · 개인·법인 정회원권", tag: "충남 아산", link: "dogo-cc/" },
     { title: "포라이즌CC", sub: "순천 27홀(구 승주CC) · 정회원/무기명 · 골프텔 및 국내외 제휴", tag: "전남 순천", link: "fourizon-cc/" },
+    { title: "세종레이캐슬CC", sub: "27홀 퍼블릭 · MARS 50평형 리조트 · R150~R500 동반·위임 할인", tag: "세종 전의", link: "raycastle-cc/" },
 ];
 
 const dataCondo = [
@@ -136,6 +137,7 @@ const dataUnnamed = [
     { title: "정산CC 무기명", sub: "정회원 2 + 가족 2 + 평일 2 + 무기명카드 2매 · 동반·위임 무제한", tag: "경남 김해", link: "jeongsan-cc/#unnamed" },
     { title: "이포CC 무기명", sub: "무기명 4인 · 주중 10회·주말 8회 부킹 보장 (주중 9만 · 주말 11만)", tag: "경기 여주", link: "ipo-cc/#unnamed" },
     { title: "포라이즌CC 무기명", sub: "정회원 1인 + 무기명 4인 · 월 주중·주말 각 2~6회", tag: "전남 순천", link: "fourizon-cc/#unnamed" },
+    { title: "세종레이캐슬CC 동반", sub: "동반 3인 · 그린피 30~60% 할인 · MARS 리조트 연 36~120박", tag: "세종 전의", link: "raycastle-cc/#unnamed" },
 ];
 
 // [분양 안내 섹션 데이터] - 여기에 원하는 분양 상품들을 추가하시면 카드가 자동으로 생성됩니다!
