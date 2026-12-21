@@ -73,6 +73,7 @@ const dataGolf = [
     { title: "도고CC", sub: "충남 아산 18홀 회원제 · 1975년 개장 · 개인·법인 정회원권", tag: "충남 아산", link: "dogo-cc/" },
     { title: "포라이즌CC", sub: "순천 27홀(구 승주CC) · 정회원/무기명 · 골프텔 및 국내외 제휴", tag: "전남 순천", link: "fourizon-cc/" },
     { title: "세종레이캐슬CC", sub: "27홀 퍼블릭 · MARS 50평형 리조트 · R150~R500 동반·위임 할인", tag: "세종 전의", link: "raycastle-cc/" },
+    { title: "동래베네스트CC", sub: "삼성물산 운영 18홀 · 부산 금정구 · 정회원 주중 9만/주말 11만", tag: "부산 금정", link: "dongrae-benest-cc/" },
 ];
 
 const dataCondo = [
