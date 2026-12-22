@@ -74,7 +74,7 @@ const dataGolf = [
     { title: "포라이즌CC", sub: "순천 27홀(구 승주CC) · 정회원/무기명 · 골프텔 및 국내외 제휴", tag: "전남 순천", link: "fourizon-cc/" },
     { title: "세종레이캐슬CC", sub: "27홀 퍼블릭 · MARS 50평형 리조트 · R150~R500 동반·위임 할인", tag: "세종 전의", link: "raycastle-cc/" },
     { title: "동래베네스트CC", sub: "삼성물산 운영 18홀 · 부산 금정구 · 정회원 주중 9만/주말 11만", tag: "부산 금정", link: "dongrae-benest-cc/" },
-    { title: "마우나오션CC", sub: "27홀(회원 18+대중 9) · 정회원권 / VIP회원권", tag: "경북 경주", link: "mauna-ocean-cc/" },
+    { title: "마우나오션CC", sub: "27홀(회원 18+대중 9) · 주중회원권 / 정회원권 / VIP회원권", tag: "경북 경주", link: "mauna-ocean-cc/" },
 ];
 
 const dataCondo = [
