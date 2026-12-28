@@ -75,6 +75,7 @@ const dataGolf = [
     { title: "세종레이캐슬CC", sub: "27홀 퍼블릭 · MARS 50평형 리조트 · R150~R500 동반·위임 할인", tag: "세종 전의", link: "raycastle-cc/" },
     { title: "동래베네스트CC", sub: "삼성물산 운영 18홀 · 부산 금정구 · 정회원 주중 9만/주말 11만", tag: "부산 금정", link: "dongrae-benest-cc/" },
     { title: "마우나오션CC", sub: "27홀(회원 18+대중 9) · 주중회원권 / 정회원권 / VIP회원권", tag: "경북 경주", link: "mauna-ocean-cc/" },
+    { title: "울산CC", sub: "사단법인 27홀 · 사원 23,000원·카트비 면제 · 지정인 1인", tag: "울산 울주", link: "ulsan-cc/" },
 ];
 
 const dataCondo = [
